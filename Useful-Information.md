@@ -32,8 +32,16 @@ END<br>
 _Remember to change residue numbers_
 
 ### 01_prod.in
-`&cntrl imin = 0, irest = 1, ntx = 7, ntb = 2, pres0 = 1.0, ntp = 1, taup = 2.0, cut = 10.0, ntr = 0, ntc = 2, ntf = 2, tempi = 300.0, temp0 = 300.0, ntt = 3, gamma_ln = 1.0, nstlim = 50000, dt = 0.002, ntpr = 100, ntwx = 100, ntwr = 1000 /`
-
-Remember to change residue numbers
+ &cntrl<br>
+  &nbsp;imin = 0, irest = 1, ntx = 7,<br>
+  &nbsp;ntb = 2, pres0 = 1.0, ntp = 1,<br>
+&nbsp;  taup = 2.0,<br>
+  &nbsp;cut = 10.0, ntr = 0,<br>
+ &nbsp; ntc = 2, ntf = 2,<br>
+ &nbsp; tempi = 300.0, temp0 = 300.0,<br>
+ &nbsp; ntt = 3, gamma_ln = 1.0,<br>
+ &nbsp; nstlim = 50000, dt = 0.002,<br>
+&nbsp;  ntpr = 100, ntwx = 100, ntwr = 1000<br>
+ /
 
 
