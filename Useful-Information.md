@@ -9,7 +9,7 @@ Scripts & databases that should help jump start any project.
 ### Scripts
 #### Input Scripts
 ##### 01_heat.in
-`&cntrl<br> imin = 0,<br> irest = 0,<br> ntx = 1,<br> ntb = 1,<br> cut = 10.0,<br> ntr = 1,<br> ntc = 2,<br> ntf = 2,<br> tempi = 0.0,<br> temp0 = 300.0,<br> ntt = 3,<br> gamma_ln = 1.0,<br> nstlim = 10000,<br> dt = 0.002 ntpr = 100,<br> ntwx = 100,<br> ntwr = 1000<br> / Keep DNA fixed with weak restraints<br> 10.0 RES 1 20<br> END<br> END`
+`&cntrl <br> imin = 0,<br> irest = 0,<br> ntx = 1,<br> ntb = 1,<br> cut = 10.0,<br> ntr = 1,<br> ntc = 2,<br> ntf = 2,<br> tempi = 0.0,<br> temp0 = 300.0,<br> ntt = 3,<br> gamma_ln = 1.0,<br> nstlim = 10000,<br> dt = 0.002 ntpr = 100,<br> ntwx = 100,<br> ntwr = 1000<br> / Keep DNA fixed with weak restraints<br> 10.0 RES 1 20<br> END<br> END`
 
 Remember to change residue numbers
 
