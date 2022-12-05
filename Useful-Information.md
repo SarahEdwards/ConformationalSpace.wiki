@@ -55,7 +55,7 @@ _Remember to change residue numbers_
  /
 
 ## Submit Scripts & WKU HPCC Information
-These will work on the WKU HPCC to submit AMBER scripts for processing.
-Additionally, the following commands may be helpful:
-`qstat`: Brings up the list of active jobs you have submitted. (Useful for making sure a submission script has not failed, or for verifying status when returning to a project)
-`vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)
+These will work on the WKU HPCC to submit AMBER scripts for processing.<br>
+Additionally, the following commands may be helpful:<br>
+`qstat`: Brings up the list of active jobs you have submitted. (Useful for making sure a submission script has not failed, or for verifying status when returning to a project)<br>
+`vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)<br>
