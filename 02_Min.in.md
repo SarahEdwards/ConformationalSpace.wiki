@@ -1,8 +1,0 @@
- &cntrl
-  imin   = 1,
-  maxcyc = 5000,
-  ncyc   = 2000,
-  ntb    = 1,
-  ntr    = 0,
-  cut    = 10.0
- /
