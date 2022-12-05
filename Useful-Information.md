@@ -11,7 +11,7 @@ Scripts & databases that should help jump start any project.
 ##### 01_heat.in
 &cntrl<br> &nbsp; imin = 0,<br>&nbsp; irest = 0,<br>&nbsp; ntx = 1,<br>&nbsp; ntb = 1,<br>&nbsp; cut = 10.0,<br>&nbsp; ntr = 1,<br>&nbsp; ntc = 2,<br>&nbsp; ntf = 2,<br>&nbsp; tempi = 0.0,<br>&nbsp; temp0 = 300.0,<br>&nbsp; ntt = 3,<br>&nbsp; gamma_ln = 1.0,<br>&nbsp; nstlim = 10000,<br>&nbsp; dt = 0.002 ntpr = 100,<br>&nbsp; ntwx = 100,<br>&nbsp; ntwr = 1000<br>&nbsp; /<br> Keep DNA fixed with weak restraints<br> 10.0<br> RES 1 20<br> END<br> END
 
-Remember to change residue numbers
+_Remember to change residue numbers_
 
 ##### 01_min.in
 `polyA-polyT 10-mer: initial minimization solvent + ions &cntrl imin = 1, maxcyc = 2000, ncyc = 1000, ntb = 1, ntr = 1, cut = 10.0 / Hold the DNA fixed 500.0 RES 1 20 END END`
