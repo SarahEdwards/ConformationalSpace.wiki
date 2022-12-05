@@ -44,4 +44,12 @@ _Remember to change residue numbers_
   &nbsp;ntpr = 100, ntwx = 100, ntwr = 1000<br>
  /
 
-
+### 02_prod.in
+&nbsp; &cntrl<br>
+&nbsp;  imin   = 1,<br>
+&nbsp;  maxcyc = 5000,<br>
+&nbsp;  ncyc   = 2000,<br>
+&nbsp;  ntb    = 1,<br>
+&nbsp;  ntr    = 0,<br>
+&nbsp;  cut    = 10.0<br>
+ /
