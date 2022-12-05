@@ -53,3 +53,9 @@ _Remember to change residue numbers_
 &nbsp;  ntr    = 0,<br>
 &nbsp;  cut    = 10.0<br>
  /
+
+## Submit Scripts & WKU HPCC Information
+These will work on the WKU HPCC to submit AMBER scripts for processing.
+Additionally, the following commands may be helpful:
+`qstat`: Brings up the list of active jobs you have submitted. (Useful for making sure a submission script has not failed, or for verifying status when returning to a project)
+`vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)
