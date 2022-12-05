@@ -35,13 +35,13 @@ _Remember to change residue numbers_
  &cntrl<br>
   &nbsp;imin = 0, irest = 1, ntx = 7,<br>
   &nbsp;ntb = 2, pres0 = 1.0, ntp = 1,<br>
-&nbsp;  taup = 2.0,<br>
+  &nbsp;taup = 2.0,<br>
   &nbsp;cut = 10.0, ntr = 0,<br>
- &nbsp; ntc = 2, ntf = 2,<br>
- &nbsp; tempi = 300.0, temp0 = 300.0,<br>
- &nbsp; ntt = 3, gamma_ln = 1.0,<br>
- &nbsp; nstlim = 50000, dt = 0.002,<br>
-&nbsp;  ntpr = 100, ntwx = 100, ntwr = 1000<br>
+  &nbsp;ntc = 2, ntf = 2,<br>
+  &nbsp;tempi = 300.0, temp0 = 300.0,<br>
+  &nbsp;ntt = 3, gamma_ln = 1.0,<br>
+  &nbsp;nstlim = 50000, dt = 0.002,<br>
+  &nbsp;ntpr = 100, ntwx = 100, ntwr = 1000<br>
  /
 
 
