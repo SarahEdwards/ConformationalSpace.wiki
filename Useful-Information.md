@@ -8,10 +8,11 @@ Scripts & databases that should help jump start any project.
 
 ### Scripts
 #### Input Scripts
-##### 01_min.in
+##### 01_heat.in
 `&cntrl imin = 0, irest = 0, ntx = 1, ntb = 1, cut = 10.0, ntr = 1, ntc = 2, ntf = 2, tempi = 0.0, temp0 = 300.0, ntt = 3, gamma_ln = 1.0, nstlim = 10000, dt = 0.002 ntpr = 100, ntwx = 100, ntwr = 1000 / Keep DNA fixed with weak restraints 10.0 RES 1 20 END END`
 
 Remember to change residue numbers
 
-##### 01_.....
+##### 01_min.in
+`
 
