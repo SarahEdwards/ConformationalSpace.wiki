@@ -45,7 +45,7 @@ _Remember to change residue numbers_
  /
 
 ### 02_prod.in
-&nbsp; &cntrl<br>
+&cntrl<br>
 &nbsp;  imin   = 1,<br>
 &nbsp;  maxcyc = 5000,<br>
 &nbsp;  ncyc   = 2000,<br>
