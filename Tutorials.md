@@ -33,7 +33,7 @@ Instead, I should use no spaces, camel case, and prefix codes to yield:
 * `i02-1f6mIsothermHeat.in`
 * `i03-1f6mIsothermProd.in`
 * `i04-1f6mIsothermCool.in`
-* `i05-1f6mIsothermProd2.in`
+* `i05-1f6mIsothermProd2.in`<br>
 This ensures I only need to type three characters before tab autocomplete fills in my file name for me.
 
 ### Naming Conventions
