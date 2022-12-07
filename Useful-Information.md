@@ -59,3 +59,13 @@ These will work on the WKU HPCC to submit AMBER scripts for processing.<br>
 Additionally, the following commands may be helpful:<br>
 `qstat`: Brings up the list of active jobs you have submitted. (Useful for making sure a submission script has not failed, or for verifying status when returning to a project)<br>
 `vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)<br>
+
+### Submit Scripts
+#### 
+/#!/bin/bash <br>
+&nbsp;  2 #PBS -l procs=100<br>
+&nbsp;  3 #PBS -o mpiAmber.out<br>
+&nbsp;  4 #PBS -e mpiAmber.error<br>
+&nbsp;  5 <br>
+&nbsp;  6 cd $PBS_O_HOME/Fab2<br>
+&nbsp;  7 mpirun sander -O -i 01_Min.in -o min1.out -p 1ay1.prmtop -c 1ay1.inpcrd -r min1.rst<br>
