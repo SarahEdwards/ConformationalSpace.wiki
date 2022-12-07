@@ -1,11 +1,18 @@
 Scripts & databases that should help jump start any project.
 
-* ZDock database: the UMass Med school ZDock protein docking database
-* Scripts: helpful AMBER scripts. It's always best to adapt a wheel, rather than reinvent one
+* ZDock database: the UMass Med school ZDock protein docking benchmark database
 * HPCC Information: linux code & information unique to the WKU HPCC
+* Scripts: helpful AMBER scripts. It's always best to adapt a wheel, rather than reinvent one
+
 
 #  ZDock Database
 [[External] UMass Med ZDock Database](https://zlab.umassmed.edu/benchmark/)
+
+# HPCC Information
+The following commands may be helpful:<br>
+`qstat`: Brings up the list of active jobs you have submitted. (Useful for making sure a submission script has properly initialized, or for verifying status when returning to a project)<br>
+`vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)<br>
+`qsub [filename]`: Submit an submit script (.sh) for processing on the cluster
 
 # Scripts
 ## Input Scripts
@@ -80,9 +87,3 @@ _Remember to change residue numbers_
 &nbsp;  5 <br>
 &nbsp;  6 cd $PBS_O_HOME/Fab2<br>
 &nbsp;  7 mpirun sander -O -i 01_Heat.in -o heat1.out -p 1ay1.prmtop -c min2.rst -r heat1.rst -x 01_Heat.mdcrd -ref     min2.rst<br>
-
-## HPCC Information
-The following commands may be helpful:<br>
-`qstat`: Brings up the list of active jobs you have submitted. (Useful for making sure a submission script has properly initialized, or for verifying status when returning to a project)<br>
-`vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)<br>
-`qsub [filename]`: Submit an submit script (.sh) for processing on the cluster
