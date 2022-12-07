@@ -1,8 +1,8 @@
 # Linux
 ## Commands
-`mkdir [folderName]`: make directory. Creates a new folder with the given `folderName`<br>
-`ls`: list. Prints the contents of the current folder.<br>
-`cd [folderPath]`: change directory. Changes the working folder to the given `folderPath`<br>
+`mkdir [folderName]`: make directory. Creates a new folder with the given `folderName` <br>
+`ls`: list. Prints the contents of the current folder. <br>
+`cd [folderPath]`: change directory. Changes the working folder to the given `folderPath` <br>
 ##### Special cases of cd
 * `cd ..`: change directory to parent. Changes the working folder to the parent of the current working folder.<br>
 * `cd ~`: change directory to home. Changes the working folder to the user's home folder<br>
