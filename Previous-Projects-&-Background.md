@@ -14,6 +14,7 @@ Thesis by Phoenix Gray, Spring 2020. Compiled & Edited by Zach Stichter, Fall 20
 # Reviews
 ## Beyond Spectroscopy: Integrated Analysis of DEER Data Provides Synergistic Results (Zach Stichter)<br>
 Literature Review by Zach Stichter, Fall 2022. Intended as a broad primer for applications of DEER data & the types of information we use in our current research. <br>
+
 [Stichter Literature Reveiw Final Manuscript.pdf](https://github.com/SarahEdwards/ConformationalSpace/files/10172846/Stichter.Literature.Reveiw.Final.Manuscript.pdf)
 
 
