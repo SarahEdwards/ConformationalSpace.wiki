@@ -1,6 +1,6 @@
 # Projects
 ## Using Simulated Annealing Techniques to Improve Protein Docking Compatibility (Phoenix Gray)<br>
-Thesis by Phoenix Gray, Spring 2020. Compiled & Edited by Zach Stichter, Fall 2022. In the case of any discrepancies between the original component pieces and the edited version, the original components take precedence.
+Thesis by Phoenix Gray, Spring 2020. Compiled & Edited by Zach Stichter, Fall 2022. In the case of any discrepancies between the original component pieces and the edited version, the original components take precedence. <br>
 
 [phoenixGrayCombinedThesis.docx](https://github.com/SarahEdwards/ConformationalSpace/files/10157314/phoenixGrayThesis.docx)<br>
 [phoenixGrayThesis-Presentation.pptx](https://github.com/SarahEdwards/ConformationalSpace/files/10157315/Thesis.Presentation.pptx)<br>
@@ -13,11 +13,12 @@ Thesis by Phoenix Gray, Spring 2020. Compiled & Edited by Zach Stichter, Fall 20
 
 # Reviews
 ## Beyond Spectroscopy: Integrated Analysis of DEER Data Provides Synergistic Results (Zach Stichter)<br>
-Literature Review by Zach Stichter, Fall 2022. Intended as a broad primer for applications of DEER data & the types of information we use in our current research. 
+Literature Review by Zach Stichter, Fall 2022. Intended as a broad primer for applications of DEER data & the types of information we use in our current research. <br>
 [Stichter Literature Reveiw Final Manuscript.pdf](https://github.com/SarahEdwards/ConformationalSpace/files/10172846/Stichter.Literature.Reveiw.Final.Manuscript.pdf)
 
 
 # Published Research
-## TagDock: An Efficient Rigid Body Docking Algorithm for Oligomeric Protein Complex Model Construction and Experiment Planning (Smith, Edwards, Moth, & Lybrand). Outlines TagDock, a protein docking algorithm. Used in most of our research.
+## TagDock: An Efficient Rigid Body Docking Algorithm for Oligomeric Protein Complex Model Construction and Experiment Planning (Smith, Edwards, Moth, & Lybrand). 
+Outlines TagDock, a protein docking algorithm. Used in most of our research. <br>
 
 [Smith et al. - 2013 - TagDock An Efficient Rigid Body Docking Algorithm.pdf](https://github.com/SarahEdwards/ConformationalSpace/files/10172863/Smith.et.al.-.2013.-.TagDock.An.Efficient.Rigid.Body.Docking.Algorithm.pdf)
