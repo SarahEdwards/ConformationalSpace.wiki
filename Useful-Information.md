@@ -62,7 +62,7 @@ Additionally, the following commands may be helpful:<br>
 
 ### Submit Scripts
 #### 
-/#!/bin/bash <br>
+'#!/bin/bash <br>
 &nbsp;  2 #PBS -l procs=100<br>
 &nbsp;  3 #PBS -o mpiAmber.out<br>
 &nbsp;  4 #PBS -e mpiAmber.error<br>
