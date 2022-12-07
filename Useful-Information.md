@@ -61,7 +61,7 @@ Additionally, the following commands may be helpful:<br>
 `vi [filename]`: Opens a file in the vi command line text editor. (You will likely make any necessary changes using vi)<br>
 
 ### Submit Scripts
-#### 
+#### Fixed Protein
 &#35;!/bin/bash <br>
 &nbsp;  2 #PBS -l procs=100<br>
 &nbsp;  3 #PBS -o mpiAmber.out<br>
@@ -69,3 +69,4 @@ Additionally, the following commands may be helpful:<br>
 &nbsp;  5 <br>
 &nbsp;  6 cd $PBS_O_HOME/Fab2<br>
 &nbsp;  7 mpirun sander -O -i 01_Min.in -o min1.out -p 1ay1.prmtop -c 1ay1.inpcrd -r min1.rst<br>
+#### Free Protein
