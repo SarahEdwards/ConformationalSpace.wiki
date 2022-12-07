@@ -26,8 +26,8 @@ Example: I have a protein file named `1F6M Isotherm`. I submit this file to Ambe
 * `1F6M Isotherm Heat.in`
 * `1F6M Isotherm Prod.in`
 * `1F6M Isotherm Cool.in`
-* `1F6M Isotherm Prod2.in`
-These five file names are virtually identical. Additionally, they contain spaces and unnecessary capitalization. This means I will need to type 18 characters before I get unique data. Further, after running my simulation, I am given three additional files for each input (`.out`, `.rst`, and `.mdcrd`). This means I will have to type the full file name to identify which file I want to use.
+* `1F6M Isotherm Prod2.in` <br>
+These five file names are virtually identical. Additionally, they contain spaces and unnecessary capitalization. This means I will need to type 18 characters before I get unique data. Further, after running my simulation, I am given three additional files for each input (`.out`, `.rst`, and `.mdcrd`). This means I will have to type the full file name to identify which file I want to use.<br>
 Instead, I should use no spaces, camel case, and prefix codes to yield:
 * `i01-1f6mIsothermMin.in`
 * `i02-1f6mIsothermHeat.in`
