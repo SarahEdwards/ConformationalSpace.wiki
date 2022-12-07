@@ -70,3 +70,10 @@ Additionally, the following commands may be helpful:<br>
 &nbsp;  6 cd $PBS_O_HOME/Fab2<br>
 &nbsp;  7 mpirun sander -O -i 01_Min.in -o min1.out -p 1ay1.prmtop -c 1ay1.inpcrd -r min1.rst<br>
 #### Free Protein
+&#35;!/bin/bash<br>
+&nbsp;  2 #PBS -l procs=100<br>
+&nbsp;  3 #PBS -o mpiAmber.out<br>
+&nbsp;  4 #PBS -e mpiAmber.error<br>
+&nbsp;  5 <br>
+&nbsp;  6 cd $PBS_O_HOME/Fab2<br>
+&nbsp;  7 mpirun sander -O -i 02_Min.in -o min2.out -p 1ay1.prmtop -c min1.rst -r min2.rst<br>
