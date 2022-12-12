@@ -42,7 +42,7 @@ This ensures I only need to type three characters before tab autocomplete fills 
 # AMBER 14
 
 [Tutorial (via Web Archive)](https://web.archive.org/web/20150801200019/http://ambermd.org/tutorials)
-## Adjustments
+## B0 Adjustments
 The following changes should be implemented to perform this tutorial on the WKU HPCC:
 * Step 6: The tutorial indicates xLEaP as the topology & coordinate file creator. However, xLEaP is not installed on the HPCC. Use `tleap` to initialize the tLEaP program instead. Use all commands within tLEaP as indicated. Check your input coordinate and parameter topology files as indicated in step 11.
 * Step 13 (And throughout): The tutorial indicates gedit as the text editor of choice. Use `vi [filename]` instead.
