@@ -6,7 +6,7 @@
 `pwd`: print working directory. Prints the path of the current working directory<br>
 `[Tab]`: autocomplete. Press tab to autocomplete unique file & directory names.<br>
 `qsub [fileName]`: qSubmit. Submit a file for processing on the HPCC <br>
-`qstat`: qStatus. Check the status of your current active jobs. This is extremely useful for verifying that a submit script has completed successfully. About 30s after submitting a job, perform a qstat. If your job is in the list, then everything worked correctly. If not, try again, and if it continues to be absent, your script failed.
+`qstat`: qStatus. Check the status of your current active jobs. This is extremely useful for verifying that a submit script has completed successfully. About 30s after submitting a job, perform a qstat. If your job is in the list, then everything worked correctly. If not, try again, and if it continues to be absent, your script failed or has already resolved successfully.
 ##### Special cases of cd
 * `cd ..`: change directory to parent. Changes the working folder to the parent of the current working folder.<br>
 * `cd ~`: change directory to home. Changes the working folder to the user's home folder<br>
