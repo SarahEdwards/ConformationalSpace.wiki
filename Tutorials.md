@@ -43,7 +43,7 @@ This ensures I only need to type three characters before tab autocomplete fills 
 
 [Tutorial (via Web Archive)](https://web.archive.org/web/20150801200019/http://ambermd.org/tutorials)
 ## B0 Adjustments
-The following changes should be implemented to perform this tutorial on the WKU HPCC:
+The following changes should be implemented to perform tutorial B0 on the WKU HPCC:
 * Step 6: The tutorial indicates xLEaP as the topology & coordinate file creator. However, xLEaP is not installed on the HPCC. Use `tleap` to initialize the tLEaP program instead. Use all commands within tLEaP as indicated. Check your input coordinate and parameter topology files as indicated in step 11.
 * Step 13 (And throughout): The tutorial indicates gedit as the text editor of choice. Use `vi [filename]` instead.
 * Steps 18, 20, & 22: Don't be concerned if your output files are not identical to the tutorial's. MD is something like rolling a marble down a hill a thousand times in a row. It will likely end up in a very similar place, but it may take different paths to arrive there.
