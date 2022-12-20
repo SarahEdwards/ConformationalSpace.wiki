@@ -4,6 +4,7 @@
 `ls`: list. Prints the contents of the current folder. <br>
 `cd [folderPath]`: change directory. Changes the working folder to the given `folderPath` <br>
 `pwd`: print working directory. Prints the path of the current working directory<br>
+`Parameter Expansion`: useful for cutting strings, etc. See good example [here](https://stackoverflow.com/questions/19482123/extract-part-of-a-string-using-bash-cut-split) <br>
 `[Tab]`: autocomplete. Press tab to autocomplete unique file & directory names.<br>
 `qsub [fileName]`: qSubmit. Submit a file for processing on the HPCC <br>
 `qstat`: qStatus. Check the status of your current active jobs. This is extremely useful for verifying that a submit script has completed successfully. About 30s after submitting a job, perform a qstat. If your job is in the list, then everything worked correctly. If not, try again, and if it continues to be absent, your script failed or has already resolved successfully.
