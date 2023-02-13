@@ -40,9 +40,27 @@ This ensures I only need to type three characters before tab autocomplete fills 
 ### Naming Conventions
 See the [IBM Naming Conventions](https://www.ibm.com/docs/en/aix/7.2?topic=files-file-naming-conventions) for broad guidelines. In short, best practice is to use lower case or camel case file names with optional prefix codes for commonly accessed files. Be specific in naming your file or directory. Avoid special characters (` / \ " ' * ; - ? [ ] ( ) ~ ! $ { } &lt > # @ & | space tab newline`). There should only be one file with a given name per directory; avoid `*.ext.1, *.ext.2, *.ext.3` or similar situations in long term file storage.
 
+# Python
+I have found it helpful to use python for much of my scripting. It is an object-oriented language and is widely used in developing websites and software, task automation, data analysis, and data visualization. Python is comparatively easy to learn, and is a highly transferrable skill, so I recommend using it!
+
+## Version
+WKU Chronos is running Python 2.6 as of 02/13/2023.
+
+## References
+Google will give you a number of python references for any question you might have. Stack Exchange is particularly helpful in finding problem-adjacent cases that may have a similar solution. Additionally, the [documentation](https://docs.python.org/2.7/) is extraordinarily helpful in providing answers. If you have any familiarity with coding at all, I would recommend beginning with the documentation and moving on from there.
+
+## Support
+Codecademy seems like the better tutorial if you aren't yet familiar with computer programming.
+[Educative Tutorial](https://www.educative.io/courses/learn-python-3-from-scratch)
+[Codecademy Tutorial](https://www.codecademy.com/learn/learn-python)
+
+
 # AMBER 14
 
+AMBER is the molecular dynamics software we use to perform conformational space searches such as simulated annealing.
 [Tutorial (via Web Archive)](https://web.archive.org/web/20150801200019/http://ambermd.org/tutorials)
+[Manual](https://ambermd.org/doc12/Amber14.pdf)
+
 ## B0 Adjustments
 The following changes should be implemented to perform tutorial B0 on the WKU HPCC:
 * Step 6: The tutorial indicates xLEaP as the topology & coordinate file creator. However, xLEaP is not installed on the HPCC. Use `tleap` to initialize the tLEaP program instead. Use all commands within tLEaP as indicated. Check your input coordinate and parameter topology files as indicated in step 11.
