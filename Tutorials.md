@@ -17,7 +17,7 @@ Additionally, `..` and `~` can always be used to represent the parent folder or 
 ## Directory Structure, File Names, and Naming Conventions
 These are the computational equivalent to cleaning glassware, checking tubing, and stocking chemicals. Do this well, and your life will be **much** easier. Do this poorly, and you will struggle to make effective progress.
 ### Directory Structure
-[insert information here on advice of Dr. Edwards]
+A treed directory is best practice, with subdirectories organized on a continuum from broad theme to specific topic. For naming, see the [IBM Naming Conventions.](https://www.ibm.com/docs/en/aix/7.2?topic=files-file-naming-conventions). [This](https://github.com/SarahEdwards/ConformationalSpace/files/10723988/tree-example.txt) is an example of my current home directory tree. Note the many levels of subdirectories, arranged as described.
 
 ### File Names
 Should be clear, specific, and easy to type.<br>
@@ -38,7 +38,7 @@ Instead, I should use no spaces, camel case, and prefix codes to yield:
 This ensures I only need to type three characters before tab autocomplete fills in my file name for me.
 
 ### Naming Conventions
-[insert content later on advice from Dr. Edwards]
+See the [IBM Naming Conventions](https://www.ibm.com/docs/en/aix/7.2?topic=files-file-naming-conventions) for broad guidelines. In short, best practice is to use lower case or camel case file names with optional prefix codes for commonly accessed files. Be specific in naming your file or directory. Avoid special characters (` / \ " ' * ; - ? [ ] ( ) ~ ! $ { } &lt > # @ & | space tab newline`). There should only be one file with a given name per directory; avoid `*.ext.1, *.ext.2, *.ext.3` or similar situations in long term file storage.
 
 # AMBER 14
 
