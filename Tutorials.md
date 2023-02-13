@@ -50,15 +50,15 @@ WKU Chronos is running Python 2.6 as of 02/13/2023.
 Google will give you a number of python references for any question you might have. Stack Exchange is particularly helpful in finding problem-adjacent cases that may have a similar solution. Additionally, the [documentation](https://docs.python.org/2.7/) is extraordinarily helpful in providing answers. If you have any familiarity with coding at all, I would recommend beginning with the documentation and moving on from there.
 
 ## Support
-Codecademy seems like the better tutorial if you aren't yet familiar with computer programming.
-[Educative Tutorial](https://www.educative.io/courses/learn-python-3-from-scratch)
+Codecademy seems like the better tutorial if you aren't yet familiar with computer programming. <br>
+[Educative Tutorial](https://www.educative.io/courses/learn-python-3-from-scratch) <br>
 [Codecademy Tutorial](https://www.codecademy.com/learn/learn-python)
 
 
 # AMBER 14
 
-AMBER is the molecular dynamics software we use to perform conformational space searches such as simulated annealing.
-[Tutorial (via Web Archive)](https://web.archive.org/web/20150801200019/http://ambermd.org/tutorials)
+AMBER is the molecular dynamics software we use to perform conformational space searches such as simulated annealing. <br>
+[Tutorial (via Web Archive)](https://web.archive.org/web/20150801200019/http://ambermd.org/tutorials) <br>
 [Manual](https://ambermd.org/doc12/Amber14.pdf)
 
 ## B0 Adjustments
